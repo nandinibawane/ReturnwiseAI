@@ -1,0 +1,12 @@
+
+venv/
+.env
+__pycache__/
+*.pyc
+
+
+
+# venv/	Prevents uploading virtual environment
+# .env	Protects database passwords and API keys
+# __pycache__/	Ignores Python cache folders
+# *.pyc	Ignores compiled Python files

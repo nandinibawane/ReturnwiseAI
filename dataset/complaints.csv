@@ -1,0 +1,780 @@
+utterance,intent
+"My laptop arrived with a broken screen",Damaged Product
+"The phone I received is not working",Damaged Product
+"My product is physically damaged",Damaged Product
+"The laptop screen is cracked",Damaged Product
+"I received a defective product",Damaged Product
+"I received a different product",Wrong Product
+"I ordered a laptop but received a phone",Wrong Product
+"The item delivered is not what I purchased",Wrong Product
+"I received the wrong size",Wrong Product
+"You sent me the wrong colour",Wrong Product
+"I want to return my product",Return Request
+"How can I return my order",Return Request
+"I would like to send this item back",Return Request
+"Can I request a product return",Return Request
+"I am not satisfied and want to return this item",Return Request
+"My refund has not arrived",Refund Issue
+"I am still waiting for my refund",Refund Issue
+"My money has not been credited",Refund Issue
+"When will I receive my refund",Refund Issue
+"I returned the product but haven't received my money",Refund Issue
+"My package is arriving late",Delivery Delay
+"My order has not arrived on time",Delivery Delay
+"The delivery date has passed",Delivery Delay
+"My shipment is delayed",Delivery Delay
+"I have been waiting too long for my order",Delivery Delay
+"My payment failed during checkout",Payment Issue
+"Money was deducted but my order was not placed",Payment Issue
+"I am unable to complete the payment",Payment Issue
+"My transaction failed",Payment Issue
+"I was charged twice for one order",Payment Issue
+"I want to cancel my order",Order Cancellation
+"Please cancel my purchase",Order Cancellation
+"I no longer need this product",Order Cancellation
+"Cancel my order before it is shipped",Order Cancellation
+"I changed my mind and want to cancel",Order Cancellation
+"utterance",intent
+"My headphones are not working at all",Product Issues
+"My new laptop arrived with a cracked screen",Product Issues
+"The phone camera is blurry",Product Issues
+"The shoes delivered have a torn sole",Product Issues
+"My mixer grinder makes a burning smell",Product Issues
+"My smartwatch does not turn on",Product Issues
+"The shirt has a hole near the sleeve",Product Issues
+"The product stopped working after two days",Product Issues
+"I received a damaged item in my parcel",Product Issues
+"My tablet screen keeps flickering",Product Issues
+"The zipper on my bag is broken",Product Issues
+"The charger included in the box is defective",Product Issues
+"Several keys on my keyboard are not working",Product Issues
+"The water bottle is leaking from its cap",Product Issues
+"The delivered chair has a broken leg",Product Issues
+"The item inside the crushed package is damaged",Product Issues
+"My earbuds have no sound on the left side",Product Issues
+"My printer is not printing properly",Product Issues
+"My new phone keeps restarting",Product Issues
+"The dress has stains on the front",Product Issues
+"My laptop battery is not charging",Product Issues
+"The watch strap was broken when I opened the package",Product Issues
+"The toy arrived with broken pieces",Product Issues
+"My monitor screen has dead pixels",Product Issues
+"The electric kettle is not heating water",Product Issues
+"My headphones have a loose connection",Product Issues
+"The suitcase handle is stuck",Product Issues
+"My new camera lens is scratched",Product Issues
+"The product is defective and cannot be used",Product Issues
+"The shoes have uneven stitching",Product Issues
+"My power bank does not hold a charge",Product Issues
+"The fan makes a loud grinding noise",Product Issues
+"The ceramic mug arrived shattered",Product Issues
+"The remote control buttons are not responding",Product Issues
+"My phone speaker produces distorted sound",Product Issues
+"The backpack strap is detached",Product Issues
+"The product arrived wet and damaged",Product Issues
+"The washing machine accessory is broken",Product Issues
+"My keyboard casing is cracked",Product Issues
+"The item has a manufacturing defect",Product Issues
+"My laptop hinge is damaged",Product Issues
+"The glass container was shattered during delivery",Product Issues
+"My Bluetooth speaker will not connect",Product Issues
+"The appliance switches off after a few minutes",Product Issues
+"The product has unexpected scratches",Product Issues
+"My headphones keep disconnecting",Product Issues
+"The phone has a faulty charging port",Product Issues
+"The bedsheet fabric is torn",Product Issues
+"The product is missing a part and another part is damaged",Product Issues
+"My new mouse keeps freezing",Product Issues
+"I would like to return the shoes I ordered",Return Requests
+"Please tell me how to start a return",Return Requests
+"I changed my mind and want to send this item back",Return Requests
+"Can you arrange a pickup for my return",Return Requests
+"I need to return my order because it does not fit",Return Requests
+"How many days do I have to request a return",Return Requests
+"I want to return this product and get a refund",Return Requests
+"Please arrange a return pickup for my order",Return Requests
+"The size I selected is too small so I want to return it",Return Requests
+"I no longer need this item and would like to return it",Return Requests
+"Can I return a product purchased last week",Return Requests
+"How can I return an online order",Return Requests
+"Please schedule a return pickup from my address",Return Requests
+"I received the item but would prefer to return it",Return Requests
+"Where can I submit a return request",Return Requests
+"I want to return this jacket because it does not fit",Return Requests
+"Can you help me with the return process",Return Requests
+"I want to return this product under your return policy",Return Requests
+"Please create a return request for my order",Return Requests
+"I ordered the wrong size and need to return the item",Return Requests
+"Is it possible to return this purchase",Return Requests
+"I want to send back the headphones I bought",Return Requests
+"Could you explain how I can request a product return",Return Requests
+"Please collect the item I want to return",Return Requests
+"I would like to return the product and receive my money back",Return Requests
+"The item is not suitable for me so I want to return it",Return Requests
+"Can I get a return label for this order",Return Requests
+"I need help returning an item purchased online",Return Requests
+"Is this order eligible for a return",Return Requests
+"I want to place a return request for the delivered product",Return Requests
+"How do I book a pickup for a return",Return Requests
+"I would like to return the shoes because they are uncomfortable",Return Requests
+"I accidentally ordered two items and want to return one",Return Requests
+"Please guide me through sending this item back",Return Requests
+"I want to return my purchase before the return window closes",Return Requests
+"Can you register a return for this order",Return Requests
+"I do not want to keep this product and wish to return it",Return Requests
+"Please help me submit a return request online",Return Requests
+"I want to return the item instead of exchanging it",Return Requests
+"Can someone collect the product I am returning",Return Requests
+"I need to know the return procedure for this product",Return Requests
+"I would like to send this order back to the seller",Return Requests
+"Please initiate the return process for my recent purchase",Return Requests
+"The product does not meet my needs and I want to return it",Return Requests
+"Can I request a return pickup for tomorrow",Return Requests
+"I want to return the item I received yesterday",Return Requests
+"Where can I track my return request",Return Requests
+"I am requesting a return for the product in my order",Return Requests
+"How can I send this item back to your warehouse",Return Requests
+"I would like to return this purchase according to the policy",Return Requests
+utterance,intent
+"My new laptop shuts down without warning",Product Issues
+"The laptop keyboard has several keys that do not work",Product Issues
+"My laptop screen shows horizontal lines",Product Issues
+"The laptop touchpad is not responding",Product Issues
+"My laptop fan makes a rattling sound",Product Issues
+"The laptop charger gets extremely hot",Product Issues
+"My laptop hinge has become loose",Product Issues
+"The laptop battery percentage drops suddenly",Product Issues
+"My laptop speakers produce crackling audio",Product Issues
+"The laptop camera image is very dark",Product Issues
+"My phone touchscreen responds very slowly",Product Issues
+"The phone battery drains even when it is switched off",Product Issues
+"My phone charging port feels loose",Product Issues
+"The phone microphone produces unclear audio",Product Issues
+"My phone screen has a green vertical line",Product Issues
+"The phone volume button is stuck",Product Issues
+"My phone keeps overheating while charging",Product Issues
+"The phone back cover is separating from the body",Product Issues
+"My phone camera does not focus properly",Product Issues
+"The phone speaker has stopped producing sound",Product Issues
+"My tablet freezes whenever I open an application",Product Issues
+"The tablet charging cable does not fit properly",Product Issues
+"My tablet has a cracked corner",Product Issues
+"The tablet stylus is not detecting pressure",Product Issues
+"The tablet battery does not last even one hour",Product Issues
+"My smartwatch screen has stopped responding",Product Issues
+"The smartwatch strap clasp will not stay closed",Product Issues
+"My fitness band is not recording steps accurately",Product Issues
+"The smartwatch does not vibrate for alerts",Product Issues
+"My fitness tracker display keeps flickering",Product Issues
+"One side of my wireless earbuds is completely silent",Product Issues
+"My headphones produce static noise",Product Issues
+"The headphone headband has snapped",Product Issues
+"The earbuds do not fit properly because the tips are loose",Product Issues
+"My Bluetooth speaker distorts music at low volume",Product Issues
+"The speaker battery indicator never changes",Product Issues
+"My wired earphones have stopped working on one side",Product Issues
+"The headphone charging case does not close",Product Issues
+"My gaming headset microphone sounds muffled",Product Issues
+"The speaker power button is stuck",Product Issues
+"The television has a dark patch on the display",Product Issues
+"My smart TV keeps restarting by itself",Product Issues
+"The television remote battery compartment is broken",Product Issues
+"The TV has no sound even at maximum volume",Product Issues
+"My monitor shows a flickering image",Product Issues
+"The monitor stand is cracked",Product Issues
+"The monitor power cable connection is unstable",Product Issues
+"My projector image is out of focus",Product Issues
+"The projector overheats after a short time",Product Issues
+"The digital photo frame has stopped displaying pictures",Product Issues
+"My camera flash is not working",Product Issues
+"The camera lens cover is stuck",Product Issues
+"My camera produces unusually grainy photographs",Product Issues
+"The camera battery compartment will not close",Product Issues
+"The tripod legs do not lock into position",Product Issues
+"My drone does not respond to the controller",Product Issues
+"The drone camera shakes during flight",Product Issues
+"The camera memory card slot is damaged",Product Issues
+"The action camera screen has a dead area",Product Issues
+"My printer prints faded text even with new ink",Product Issues
+"The printer paper feeder keeps jamming",Product Issues
+"My printer makes a loud clicking noise",Product Issues
+"The scanner produces a distorted copy",Product Issues
+"The label printer cuts off the ends of labels",Product Issues
+"The barcode scanner trigger is not responding",Product Issues
+"My keyboard repeats the same character several times",Product Issues
+"The wireless mouse disconnects every few minutes",Product Issues
+"The mouse scroll wheel moves in the wrong direction",Product Issues
+"The USB hub does not recognise connected devices",Product Issues
+"My external hard drive is making a clicking noise",Product Issues
+"The portable SSD disconnects during file transfers",Product Issues
+"The USB flash drive casing is cracked",Product Issues
+"The memory card cannot be read by any device",Product Issues
+"My router has a broken antenna",Product Issues
+"The Wi-Fi router power socket is damaged",Product Issues
+"The network switch keeps losing power",Product Issues
+"The charging cable insulation has split",Product Issues
+"The adapter plug is bent",Product Issues
+"The wireless charger gets too hot to touch",Product Issues
+"The power bank casing has started bulging",Product Issues
+"My power bank charging indicator is not working",Product Issues
+"The extension board switch is stuck in the off position",Product Issues
+"The electric kettle switches off before the water boils",Product Issues
+"My toaster burns one side of the bread",Product Issues
+"The microwave turntable has stopped rotating",Product Issues
+"The microwave door does not close properly",Product Issues
+"The induction cooktop shows an error continuously",Product Issues
+"The rice cooker inner pot coating is peeling",Product Issues
+"My mixer grinder jar leaks from the bottom",Product Issues
+"The blender motor stops when blending soft fruit",Product Issues
+"The food processor attachment does not lock",Product Issues
+"The coffee maker leaks water onto the counter",Product Issues
+"The coffee grinder produces uneven grounds",Product Issues
+"The air fryer basket handle is loose",Product Issues
+"The electric oven does not maintain the selected temperature",Product Issues
+"The dishwasher leaves food particles on plates",Product Issues
+"The washing machine does not drain water",Product Issues
+"The washing machine door seal is torn",Product Issues
+"The dryer drum makes a scraping sound",Product Issues
+"The refrigerator freezer is not freezing properly",Product Issues
+"The refrigerator door shelf is cracked",Product Issues
+"The refrigerator compressor makes a loud noise",Product Issues
+"The air conditioner blows warm air",Product Issues
+"The air cooler pump is not working",Product Issues
+"The ceiling fan wobbles at high speed",Product Issues
+"The table fan makes a clicking noise while rotating",Product Issues
+"The room heater gives off a burning smell",Product Issues
+"The water heater trips the power supply",Product Issues
+"The water purifier dispenses water very slowly",Product Issues
+"The water dispenser tap does not close completely",Product Issues
+"The vacuum cleaner loses suction after a few minutes",Product Issues
+"The vacuum cleaner power cord is damaged",Product Issues
+"The steam iron leaves brown marks on clothes",Product Issues
+"The hair dryer only works when the cable is bent",Product Issues
+"The hair straightener plates have become uneven",Product Issues
+"The electric shaver makes a loud vibrating sound",Product Issues
+"The beard trimmer blade pulls instead of cutting hair",Product Issues
+"The electric toothbrush does not hold a charge",Product Issues
+"The humidifier releases water droplets instead of mist",Product Issues
+"The air purifier makes a high-pitched noise",Product Issues
+"The exhaust fan does not rotate smoothly",Product Issues
+"The LED bulb flickers continuously",Product Issues
+"The desk lamp switch is broken",Product Issues
+"The solar light stops working after sunset",Product Issues
+"The digital clock display has missing segments",Product Issues
+"The wall clock hands keep getting stuck",Product Issues
+"The smart plug becomes disconnected from its socket",Product Issues
+"The motion sensor light switches on randomly",Product Issues
+"The doorbell speaker produces distorted sound",Product Issues
+"The smart thermostat buttons are not responding",Product Issues
+"The security camera night vision is not working",Product Issues
+"The digital thermometer gives inconsistent readings",Product Issues
+"The weighing scale does not return to zero",Product Issues
+"The sewing machine thread keeps breaking",Product Issues
+"The sewing machine foot pedal is not working",Product Issues
+"The electric screwdriver bit keeps slipping",Product Issues
+"The power drill chuck does not tighten",Product Issues
+"The drill battery does not charge fully",Product Issues
+"The garden trimmer blade is loose",Product Issues
+"The lawn mower starts but the blade does not rotate",Product Issues
+"The garden hose connector leaks under pressure",Product Issues
+"The water pump makes noise but does not pump water",Product Issues
+"The toolbox handle has broken off",Product Issues
+"The ladder locking mechanism will not engage",Product Issues
+"The bicycle chain skips while pedalling",Product Issues
+"The bicycle brakes do not grip properly",Product Issues
+"The bicycle handlebar is misaligned",Product Issues
+"The bicycle seat has a torn cover",Product Issues
+"The bicycle tyre valve is damaged",Product Issues
+"The scooter mirror keeps moving out of position",Product Issues
+"The helmet visor does not stay in place",Product Issues
+"The car phone mount keeps dropping the phone",Product Issues
+"The car dash camera screen has stopped working",Product Issues
+"The tyre inflator pressure gauge is inaccurate",Product Issues
+"The car vacuum cleaner motor does not start",Product Issues
+"The suitcase wheel is jammed",Product Issues
+"The suitcase handle gets stuck halfway",Product Issues
+"The backpack shoulder strap has torn away",Product Issues
+"The backpack zip slider has come off",Product Issues
+"The handbag lining is torn",Product Issues
+"The handbag magnetic clasp is not holding",Product Issues
+"The wallet has a broken coin compartment zip",Product Issues
+"The belt buckle does not lock securely",Product Issues
+"The shoes have uneven soles that make walking uncomfortable",Product Issues
+"The shoe heel has separated from the base",Product Issues
+"The sandals have a broken buckle",Product Issues
+"The jacket zip gets stuck halfway",Product Issues
+"The shirt seam has opened after the first wash",Product Issues
+"The dress fabric has a visible tear",Product Issues
+"The jeans stitching is coming undone",Product Issues
+"The coat buttons are missing",Product Issues
+"The bedsheet has a large tear near the corner",Product Issues
+"The blanket filling is coming out through the seams",Product Issues
+"The pillow cover zip is broken",Product Issues
+"The mattress has a damaged outer cover",Product Issues
+"The sofa upholstery has a tear",Product Issues
+"The dining table has a cracked leg",Product Issues
+"The office chair height adjustment is not working",Product Issues
+"The chair backrest does not stay upright",Product Issues
+"The desk drawer handle has snapped",Product Issues
+"The wardrobe sliding door is off its track",Product Issues
+"The cabinet hinges are loose",Product Issues
+"The bookshelf panel is cracked",Product Issues
+"The bed frame support bar is bent",Product Issues
+"The folding table does not remain stable",Product Issues
+"The curtain blind cord mechanism is jammed",Product Issues
+"The wall shelf bracket has snapped",Product Issues
+"The mirror has a crack across its surface",Product Issues
+"The ceramic plate arrived with a broken edge",Product Issues
+"The glass jar has a crack near its base",Product Issues
+"The water bottle lid does not close tightly",Product Issues
+"The thermos flask leaks when placed sideways",Product Issues
+"The lunch box locking clips are broken",Product Issues
+"The food container lid has become warped",Product Issues
+"The frying pan handle is loose",Product Issues
+"The pressure cooker gasket is damaged",Product Issues
+"The kitchen knife handle is separating from the blade",Product Issues
+"The chopping board has split down the centre",Product Issues
+"The storage rack bends under normal weight",Product Issues
+"The bathroom shelf has a broken support",Product Issues
+"The shower head spray is uneven",Product Issues
+"The kitchen tap handle is stuck",Product Issues
+"The garden hose nozzle does not shut off",Product Issues
+"The pet feeder does not dispense food at the scheduled time",Product Issues
+"The aquarium filter has stopped circulating water",Product Issues
+"The aquarium heater does not maintain the set temperature",Product Issues
+"The pet water fountain pump is noisy",Product Issues
+"The dog leash clasp does not close",Product Issues
+"The pet carrier handle is cracked",Product Issues
+"The baby stroller brake does not hold",Product Issues
+"The stroller front wheel keeps getting stuck",Product Issues
+"The baby high chair tray does not lock",Product Issues
+"The baby monitor has a faulty charging port",Product Issues
+"The toy car wheels are not attached properly",Product Issues
+"The remote-control toy does not respond to commands",Product Issues
+"The board game pieces are missing paint and are damaged",Product Issues
+"The puzzle pieces are bent and do not fit together",Product Issues
+"The doll's arm joint is broken",Product Issues
+"The building blocks do not connect securely",Product Issues
+"The camping lantern switch is defective",Product Issues
+"The camping chair frame has a bent joint",Product Issues
+"The air mattress loses air overnight",Product Issues
+"The binocular focus wheel is stuck",Product Issues
+"The telescope tripod does not remain steady",Product Issues
+"The yoga mat is splitting along the edge",Product Issues
+"The dumbbell locking collar keeps coming loose",Product Issues
+"The resistance band snapped during normal use",Product Issues
+"The treadmill belt slips while running",Product Issues
+"The exercise bike pedal is loose",Product Issues
+"The rowing machine seat does not slide smoothly",Product Issues
+"The badminton racket frame has a crack",Product Issues
+"The football has a leaking valve",Product Issues
+"The cricket bat handle is coming loose",Product Issues
+"The tennis racket grip keeps slipping",Product Issues
+"The guitar strings do not stay in tune",Product Issues
+"The guitar amplifier produces a buzzing sound",Product Issues
+"The piano keyboard has several keys that stick",Product Issues
+"The microphone stand cannot hold its height",Product Issues
+"The drawing tablet pen is not recognised",Product Issues
+"The laminator does not heat up",Product Issues
+"The paper shredder stops after one sheet",Product Issues
+"The document scanner feeder pulls multiple pages at once",Product Issues
+"The projector lens has a visible scratch",Product Issues
+"The gaming controller joystick drifts on its own",Product Issues
+"The game console overheats during normal use",Product Issues
+"The console disc drive makes a grinding noise",Product Issues
+"The e-reader screen has stopped refreshing",Product Issues
+"The smart speaker volume control is stuck",Product Issues
+"The wireless keyboard battery compartment is damaged",Product Issues
+"The laptop cooling pad fan is not spinning",Product Issues
+"The monitor has a cracked stand connector",Product Issues
+"The USB-C adapter does not recognise external displays",Product Issues
+"The phone case buttons do not line up with the phone",Product Issues
+"The screen protector has bubbles that cannot be removed",Product Issues
+"The charging dock does not connect to the device",Product Issues
+"The replacement battery does not fit the device",Product Issues
+"The product finish is peeling despite normal use",Product Issues
+"The stitching on the product has come apart",Product Issues
+"The plastic casing is cracked near the screw holes",Product Issues
+"The product makes an unusual noise when switched on",Product Issues
+"The product overheats during ordinary operation",Product Issues
+"The supplied accessory is broken and unusable",Product Issues
+"The product controls are stuck and cannot be pressed",Product Issues
+"The product has a loose internal component that rattles",Product Issues
+"The product display shows random symbols",Product Issues
+"The product does not perform its basic advertised function",Product Issues
+"The product material feels weak and has already torn",Product Issues
+"The product coating is flaking off",Product Issues
+"The product has sharp unfinished edges",Product Issues
+"The product assembly is unstable even after following the instructions",Product Issues
+"The product has a manufacturing defect near the connector",Product Issues
+"The product stopped functioning during its first use",Product Issues
+"The product produces a burning smell during operation",Product Issues
+"The product switch does not turn the device on",Product Issues
+"The product connector is bent and cannot be inserted",Product Issues
+"The product has a damaged panel that affects its operation",Product Issues
+"The product is making repeated clicking sounds",Product Issues
+"The product leaks during normal operation",Product Issues
+"The product buttons do not respond consistently",Product Issues
+"The product motor starts and stops unexpectedly",Product Issues
+"The product casing does not fit together properly",Product Issues
+"The product has a loose wheel that makes it unusable",Product Issues
+"The product surface has deep scratches",Product Issues
+"The product fabric is fraying along the seams",Product Issues
+"The product arrived with a broken fastening mechanism",Product Issues
+"The product battery compartment is damaged",Product Issues
+"The product has a faulty charging indicator",Product Issues
+"The product does not maintain its normal temperature",Product Issues
+"The product produces a distorted image",Product Issues
+"The product audio output cuts out repeatedly",Product Issues
+"The product has a damaged hinge that prevents it from opening",Product Issues
+"The product latch does not secure properly",Product Issues
+"The product wheel assembly is defective",Product Issues
+"The product handle is cracked and unsafe to use",Product Issues
+"The product has a leaking seal",Product Issues
+"The product surface is peeling after minimal use",Product Issues
+"The product is missing a functional control button",Product Issues
+"The product does not stay switched on",Product Issues
+"The product attachment keeps falling off",Product Issues
+"The product frame is bent and uneven",Product Issues
+"The product has a damaged power connection",Product Issues
+"The product gives inconsistent results each time I use it",Product Issues
+"The product display is too dim to read",Product Issues
+"The product has a broken locking pin",Product Issues
+"The product makes excessive vibration while running",Product Issues
+"The product is not working as expected because a component is faulty",Product Issues
+"The product has a damaged seal around the lid",Product Issues
+"The product surface has chipped during ordinary use",Product Issues
+"The product cable is frayed near the plug",Product Issues
+"The product casing becomes unusually hot",Product Issues
+"The product mechanism jams repeatedly",Product Issues
+"The product does not fit together because its parts are misaligned",Product Issues
+"The product has a broken support bracket",Product Issues
+"The product has a defective sensor",Product Issues
+"The product gives an error even when used correctly",Product Issues
+"The product does not hold its shape",Product Issues
+"The product fastener has snapped",Product Issues
+"The product material is thinner than it should be and tears easily",Product Issues
+"The product has a cracked base",Product Issues
+"The product hinge is making a loud squeak",Product Issues
+"The product does not charge even with a working cable",Product Issues
+"The product produces smoke when connected to power",Product Issues
+"The product has a damaged control panel",Product Issues
+"The product has a loose connection inside the casing",Product Issues
+"The product motor is unusually weak",Product Issues
+"The product lid does not stay closed",Product Issues
+"The product has a broken adjustment knob",Product Issues
+"The product is unstable because one support is shorter",Product Issues
+"The product has a defective heating element",Product Issues
+"The product has a damaged display panel",Product Issues
+"The product button has fallen inside the casing",Product Issues
+"The product produces an unpleasant electrical buzzing sound",Product Issues
+"The product seal has come loose and causes leakage",Product Issues
+"The product frame has cracked at a joint",Product Issues
+"The product does not respond to its power switch",Product Issues
+"The product's moving parts are stuck",Product Issues
+"The product has a damaged wheel bearing",Product Issues
+"The product fabric has loose threads and open seams",Product Issues
+"The product has a faulty sensor that gives incorrect readings",Product Issues
+"The product has a broken connector supplied in the box",Product Issues
+"The product is defective straight out of the package",Product Issues
+"The product has a damaged finish and uneven edges",Product Issues
+"The product makes a grinding noise during use",Product Issues
+"The product does not operate continuously without stopping",Product Issues
+"The product has a broken spring mechanism",Product Issues
+"The product has a damaged plug and cannot be powered safely",Product Issues
+"The product has a loose panel that keeps vibrating",Product Issues
+"The product has a faulty internal fan",Product Issues
+"The product does not dispense liquid properly",Product Issues
+"The product has a cracked transparent cover",Product Issues
+"The product has a broken strap attachment",Product Issues
+"The product's charging port is damaged",Product Issues
+"The product does not connect to its supplied accessory",Product Issues
+"The product has a damaged button that cannot be pressed",Product Issues
+"The product has an uneven surface that affects its use",Product Issues
+"The product is defective despite being used according to the manual",Product Issues
+"The product has a broken clip that prevents it from closing",Product Issues
+"The product has a faulty motor and stops under light load",Product Issues
+"The product has a loose panel and exposes its internal parts",Product Issues
+"The product is damaged and cannot be used for its intended purpose",Product Issues
+utterance,intent
+"I want to send back the product I purchased",Return Requests
+"Please help me return my recent order",Return Requests
+"I would like to initiate a return for this item",Return Requests
+"Can you register a return for my purchase",Return Requests
+"I no longer wish to keep this product",Return Requests
+"I want to return the item because it is not suitable",Return Requests
+"Please explain the steps to return my purchase",Return Requests
+"How do I submit a request to return an item",Return Requests
+"I need to arrange a pickup for the product I want to return",Return Requests
+"Can someone collect my unwanted purchase",Return Requests
+"I want to return the product instead of keeping it",Return Requests
+"Please guide me on returning my latest order",Return Requests
+"Can I send this product back to the seller",Return Requests
+"I would prefer to return this item",Return Requests
+"Please start the return procedure for my order",Return Requests
+"I want to place a return request today",Return Requests
+"How can I arrange collection of a returned item",Return Requests
+"I need a return pickup for the item delivered to me",Return Requests
+"Can you help me create a return request",Return Requests
+"I want to return the product I bought online",Return Requests
+"The product is not what I expected and I want to return it",Return Requests
+"I would like to return this item for personal reasons",Return Requests
+"Please tell me where to request a product return",Return Requests
+"Can I return an item without visiting a store",Return Requests
+"I want to send the delivered product back",Return Requests
+"How do I arrange a courier for my return",Return Requests
+"I need to know the process for returning an order",Return Requests
+"Please initiate a pickup for my return item",Return Requests
+"I have decided not to keep this purchase",Return Requests
+"I want to return one item from my order",Return Requests
+"Can I return only one product from a multiple-item order",Return Requests
+"I need to return the item because I selected the wrong model",Return Requests
+"I ordered the wrong colour and want to return it",Return Requests
+"The product size does not suit me so I want to return it",Return Requests
+"I want to return these shoes because they are too tight",Return Requests
+"I would like to return this dress because the fit is unsuitable",Return Requests
+"Please help me return the shirt I ordered",Return Requests
+"I want to send back the bag because it is not the right style",Return Requests
+"I need to return the headphones I purchased",Return Requests
+"Can I request a return for an unopened product",Return Requests
+"I want to return an unused item from my order",Return Requests
+"How can I return a product that I have not opened",Return Requests
+"I would like to return the extra item I ordered by mistake",Return Requests
+"I accidentally purchased the wrong product and want to return it",Return Requests
+"Please arrange a return for the duplicate item",Return Requests
+"I want to return the product because I no longer need it",Return Requests
+"Can I send back a product that I purchased yesterday",Return Requests
+"Is there a way to return an item after delivery",Return Requests
+"I need to know whether my purchase can be returned",Return Requests
+"Please check whether this product is eligible for return",Return Requests
+"Does this item qualify for a return",Return Requests
+"Can you confirm the return period for my order",Return Requests
+"How long do I have to return this product",Return Requests
+"What is the last date to request a return",Return Requests
+"Is my order still within the return window",Return Requests
+"Can I return this item after opening the package",Return Requests
+"Are opened products accepted for return",Return Requests
+"Can I return an item without its original packaging",Return Requests
+"Do I need the original box to return this product",Return Requests
+"Can I request a return if I have removed the tags",Return Requests
+"Please tell me the return conditions for this item",Return Requests
+"I want to know if this product can be sent back",Return Requests
+"Can I return a product purchased during a sale",Return Requests
+"Is a return allowed for discounted items",Return Requests
+"I need to return an item bought using a coupon",Return Requests
+"Can I return only part of a bundle purchase",Return Requests
+"I want to return one product from a combo pack",Return Requests
+"Can I return a gift that was purchased online",Return Requests
+"I received this as a gift and want to return it",Return Requests
+"How can I request a return without the buyer's account",Return Requests
+"Can I schedule a return pickup for the weekend",Return Requests
+"Please book a pickup for my return on Monday",Return Requests
+"I would like the return courier to visit tomorrow",Return Requests
+"Can the return item be collected from my office",Return Requests
+"I need to change the pickup address for my return",Return Requests
+"Please arrange collection from my current address",Return Requests
+"Can I choose a convenient time for return pickup",Return Requests
+"I want to reschedule the pickup for my return",Return Requests
+"Please schedule another pickup for the item I want to return",Return Requests
+"How can I book a return collection slot",Return Requests
+"Can I drop off the item instead of arranging pickup",Return Requests
+"Where can I drop off a product for return",Return Requests
+"Is a return drop-off option available",Return Requests
+"I prefer to send the item back through a courier",Return Requests
+"Can you provide instructions for shipping my return",Return Requests
+"Do I need to print a return label",Return Requests
+"Where can I download the return shipping label",Return Requests
+"Please generate a return label for my order",Return Requests
+"How do I attach the return label to the package",Return Requests
+"Can I return the item without printing a label",Return Requests
+"Do I need to pay for return shipping",Return Requests
+"Is the return pickup free for this order",Return Requests
+"Who will arrange the courier for my return",Return Requests
+"Can I use my own courier to return the product",Return Requests
+"Please tell me how to pack the item for return",Return Requests
+"What documents should I include with the return",Return Requests
+"Do I need to include the invoice when returning an item",Return Requests
+"Should I include all accessories with the returned product",Return Requests
+"I want to return the product along with its accessories",Return Requests
+"Can I return the item if one accessory is unused",Return Requests
+"Please tell me how to prepare the package for collection",Return Requests
+"How will I know when my return pickup is scheduled",Return Requests
+"Can I track the status of my return request",Return Requests
+"Where can I see my submitted return request",Return Requests
+"I want to check whether my return request was registered",Return Requests
+"Has my return request been created successfully",Return Requests
+"Please confirm that my return request is active",Return Requests
+"I need an update on the return request I submitted",Return Requests
+"Can you help me find my return request details",Return Requests
+"I cannot find the option to return my order",Return Requests
+"The return button is missing from my order page",Return Requests
+"I am unable to submit a return request online",Return Requests
+"The website is not accepting my return request",Return Requests
+"I need assistance with placing a return request",Return Requests
+"Can customer support help me register a return",Return Requests
+"I want to speak to someone about returning my purchase",Return Requests
+"Please help me understand the return policy",Return Requests
+"Where can I read the return policy for this product",Return Requests
+"Does this seller accept returns for this item",Return Requests
+"I want to know the return rules before sending it back",Return Requests
+"Can I return this product if I am not satisfied",Return Requests
+"Is there a return option if the product does not meet my needs",Return Requests
+"I want to return the item because I changed my mind",Return Requests
+"I purchased this by mistake and want to send it back",Return Requests
+"I no longer need the item and would like to return it",Return Requests
+"I found a different product and want to return this one",Return Requests
+"I want to return this item because I chose the wrong variant",Return Requests
+"The colour is different from what I wanted so I want to return it",Return Requests
+"The size is not right and I would like to return the item",Return Requests
+"I want to return the shoes because they are uncomfortable",Return Requests
+"The jacket does not fit me and I want to send it back",Return Requests
+"The furniture does not match my room so I want to return it",Return Requests
+"I would like to return the appliance because it is too large for my space",Return Requests
+"I want to return the duplicate purchase",Return Requests
+"Please help me return the product I ordered accidentally",Return Requests
+"I selected the wrong quantity and want to return the extra item",Return Requests
+"I need to return the product before the return deadline",Return Requests
+"Can I submit a return request today for an older order",Return Requests
+"I missed the pickup earlier and want to arrange another one",Return Requests
+"The courier could not collect my return and I need a new pickup",Return Requests
+"Please arrange another collection attempt for my return",Return Requests
+"My return pickup was missed and I want to reschedule it",Return Requests
+"Can I change the date of my return collection",Return Requests
+"I will not be available at the original pickup time",Return Requests
+"Please update the pickup date for my return request",Return Requests
+"Can I return two products from the same order together",Return Requests
+"I want to return multiple items from my purchase",Return Requests
+"Can each item in my order have a separate return request",Return Requests
+"I need to return the product but keep the other items",Return Requests
+"Please register separate returns for two products",Return Requests
+"I want to return the entire order",Return Requests
+"Can I send back all items in this order",Return Requests
+"I would like to return the complete package",Return Requests
+"How do I return an item purchased through the mobile app",Return Requests
+"Can I request a return using the website",Return Requests
+"Is it possible to arrange a return through customer support",Return Requests
+"I want to return an item ordered from my phone",Return Requests
+"Please show me how to start a return from my account",Return Requests
+"I need help finding the return option in the app",Return Requests
+"Where is the return request form on your website",Return Requests
+"Can you share the link to submit a return request",Return Requests
+"I want to return a product delivered to a different address",Return Requests
+"Can the return pickup happen at a different location",Return Requests
+"I have moved and need to update my return pickup address",Return Requests
+"Please collect my return from my workplace",Return Requests
+"Can a family member hand over the return package",Return Requests
+"Does someone need to be present during return pickup",Return Requests
+"What should I do if I cannot be home for the pickup",Return Requests
+"Can I authorise another person to hand over my return",Return Requests
+"I want to return an item that was delivered in separate packages",Return Requests
+"Can I return a product if its package arrived separately",Return Requests
+"I received multiple parcels and want to return one item",Return Requests
+"Please help me return the item from my second shipment",Return Requests
+"I want to return a product from an older purchase",Return Requests
+"Can I request a return for an order placed last month",Return Requests
+"Is the return period calculated from the order date or delivery date",Return Requests
+"Please clarify when my return window starts",Return Requests
+"Can I return a product if I have kept the packaging",Return Requests
+"Do I need to keep the tags attached for a return",Return Requests
+"Can I return an item after trying it once",Return Requests
+"Is it possible to return a product that has been assembled",Return Requests
+"I want to return the assembled furniture",Return Requests
+"Can I return an appliance after checking its size",Return Requests
+"Please tell me if accessories must be packed separately",Return Requests
+"Can I return the main product without the promotional gift",Return Requests
+"I want to return the product and all items included in the box",Return Requests
+"How should I hand over a return with several accessories",Return Requests
+"Can I request a return for a product bought with reward points",Return Requests
+"I want to return an item purchased using store credit",Return Requests
+"Is a return possible for an exchange purchase",Return Requests
+"I want to return the replacement item I received",Return Requests
+"Can I request a return after an exchange",Return Requests
+"I would like to send back the exchanged product",Return Requests
+"Please explain how to return a replacement product",Return Requests
+"I want to return the item instead of requesting an exchange",Return Requests
+"Can I choose a return rather than an exchange",Return Requests
+"I do not want a replacement and would like to return the item",Return Requests
+"Please register my preference to return the product",Return Requests
+"I want to start the return process for this purchase",Return Requests
+"Can you help me send this item back to the warehouse",Return Requests
+"Please tell me the address for returning this product",Return Requests
+"Where should I send the package for a return",Return Requests
+"Can I return this product at a nearby store",Return Requests
+"Is in-store return available for online purchases",Return Requests
+"Can I hand over an online order at your store",Return Requests
+"Please explain the in-store return process",Return Requests
+"I would like to return this item at your collection point",Return Requests
+"Can I arrange a return without the original delivery person",Return Requests
+"Please tell me how to request a return for my order number",Return Requests
+"I want to create a return request for one item in my recent order",Return Requests
+"Can you guide me through the online return form",Return Requests
+"I need help choosing a reason for my return request",Return Requests
+"Which return reason should I select for an unwanted item",Return Requests
+"Can I update the reason on my return request",Return Requests
+"I selected the wrong return reason and want to correct it",Return Requests
+"Please help me edit the details of my return request",Return Requests
+"Can I cancel my return request and create a new one",Return Requests
+"I want to withdraw my return request",Return Requests
+"I submitted a return by mistake and want to change it",Return Requests
+"Please tell me whether I can still request a return",Return Requests
+"I want to know if the return option is available for my order",Return Requests
+"Can you check the return eligibility of my purchase",Return Requests
+"Please confirm whether this item can be returned",Return Requests
+"Is this product covered by your return policy",Return Requests
+"I would like to return the item within the allowed period",Return Requests
+"Please help me submit a return before the deadline",Return Requests
+"I want to send the product back while it is still eligible",Return Requests
+"Can I return this item if I have not used it",Return Requests
+"Please arrange a pickup for the unused product",Return Requests
+"I would like to return the product in its original condition",Return Requests
+"I want to return the item with all its original packaging",Return Requests
+"Can you explain how to return a product bought as part of a bundle",Return Requests
+"I need to return one item from a promotional offer",Return Requests
+"Can I return an item purchased with another product",Return Requests
+"I want to return the product I received as a present",Return Requests
+"Please guide me through returning a gift order",Return Requests
+"Can I request a return without the original purchaser present",Return Requests
+"I want to return a product delivered to my family member",Return Requests
+"Please help me arrange a pickup for a return from another city",Return Requests
+"Can the return package be collected from a different person",Return Requests
+"I need to know how to hand over my return package",Return Requests
+"Please tell me what happens after I submit a return request",Return Requests
+"What are the next steps after registering a return",Return Requests
+"How do I prepare my item for the return courier",Return Requests
+"Can you send me the instructions for returning my order",Return Requests
+"I want to know how long the return pickup process takes",Return Requests
+"Please confirm whether a courier will collect my return",Return Requests
+"Can I request a home pickup for this item",Return Requests
+"I would like to arrange a doorstep return collection",Return Requests
+"Please help me return the product from my latest delivery",Return Requests
+"I want to send back the item that arrived this morning",Return Requests
+"Can I start a return for the product delivered today",Return Requests
+"I need to return an item from an order delivered yesterday",Return Requests
+"Please register a return for the product I received this week",Return Requests
+"I want to return my purchase before travelling",Return Requests
+"Can I arrange the return pickup before the weekend",Return Requests
+"Please schedule the collection at a suitable time",Return Requests
+"I want to return this item through your return service",Return Requests
+"Can you initiate a product return from your side",Return Requests
+"Please help me complete the return process",Return Requests
+"I would like to begin the process of sending this item back",Return Requests
+"Can you tell me how to get my item collected for return",Return Requests
+"I need to submit a request to send the product back",Return Requests
+"Please register my request to return this purchase",Return Requests
+"I want to return this order according to the stated policy",Return Requests
+"Can you help me arrange the return of my purchase",Return Requests
+"Please tell me how to proceed with returning this item",Return Requests
+"I would like to send the purchased item back to your company",Return Requests
+"Can I arrange a return for this product through customer care",Return Requests
+the weighing scale does not return to zero",Product Issues
+"the weighing machine gives incorrect readings",Product Issues
+"the digital scale does not reset",Product Issues
+"I want to return my weighing scale",Return Requests
+"I want to send this product back",Return Requests
+"The weighing scale does not return to zero",Product Issues
+"The weighing machine gives incorrect readings",Product Issues
+"The digital scale does not reset properly",Product Issues
+"The induction cooktop keeps displaying an error",Product Issues
+"My induction stove is not heating properly",Product Issues
+"The cooktop switches off automatically",Product Issues
+"The induction cooktop buttons are not responding",Product Issues
