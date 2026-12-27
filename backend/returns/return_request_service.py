@@ -1,38 +1,72 @@
 
-from backend.database import get_db_connection
-from backend.returns.return_service import check_return_eligibility
+from database import get_db_connection
+from returns.return_service import check_return_eligibility
 from datetime import date
 
 
+# -----------------------------------------
+# CREATE RETURN REQUEST
+# -----------------------------------------
+
 def create_return_request(order_id: int, return_reason: str):
 
-    # Validate return reason
-    if not return_reason or not return_reason.strip():
+    # 1. Validate order ID
+    if not isinstance(order_id, int) or order_id <= 0:
+        return {
+            "success": False,
+            "message": "Please provide a valid order ID."
+        }
+
+    # 2. Validate return reason
+    if not isinstance(return_reason, str) or not return_reason.strip():
         return {
             "success": False,
             "message": "Please provide a return reason."
         }
 
-    # Check return eligibility first
+    return_reason = return_reason.strip()
+
+    if len(return_reason) > 255:
+        return {
+            "success": False,
+            "message": "Return reason must not exceed 255 characters."
+        }
+
+    # 3. Check return eligibility
     eligibility = check_return_eligibility(order_id)
 
     if not eligibility["eligible"]:
         return {
             "success": False,
-            "message": eligibility["reason"]
+            "message": eligibility["reason"],
+            "eligibility": eligibility
         }
 
-    connection = get_db_connection()
-    cursor = connection.cursor(dictionary=True)
+    connection = None
+    cursor = None
 
     try:
-        # Check whether a pending request already exists
+
+        # 4. Connect to MySQL
+        connection = get_db_connection()
+        cursor = connection.cursor(dictionary=True)
+
+        # 5. Lock the order so two submissions cannot both insert,
+        #    then check for a request that is still in effect.
+        cursor.execute(
+            "SELECT order_id FROM orders WHERE order_id = %s FOR UPDATE",
+            (order_id,)
+        )
+        cursor.fetchone()
+
         cursor.execute(
             """
             SELECT request_id
             FROM return_requests
             WHERE order_id = %s
-              AND request_status = 'Pending'
+              AND request_status NOT IN ('Rejected', 'Cancelled')
+            LIMIT 1
+            FOR UPDATE
             """,
             (order_id,)
         )
@@ -40,39 +74,68 @@ def create_return_request(order_id: int, return_reason: str):
         existing_request = cursor.fetchone()
 
         if existing_request:
+
             return {
                 "success": False,
-                "message": "A return request is already pending for this order.",
+                "message": "A return request already exists for this order.",
                 "request_id": existing_request["request_id"]
             }
 
-        # Insert new return request
+        # 6. Insert return request
         query = """
             INSERT INTO return_requests
-            (order_id, return_reason, request_date, request_status)
+            (
+                order_id,
+                return_reason,
+                request_date,
+                request_status
+            )
             VALUES (%s, %s, %s, %s)
         """
 
         cursor.execute(
             query,
-            (order_id, return_reason.strip(), date.today(), "Pending")
+            (
+                order_id,
+                return_reason,
+                date.today(),
+                "Pending"
+            )
         )
 
+        # Store generated request ID
+        request_id = cursor.lastrowid
+
+        # 7. Commit transaction
         connection.commit()
 
+        # 8. Return confirmed result
         return {
             "success": True,
             "message": "Return request submitted successfully.",
-            "request_id": cursor.lastrowid,
+            "request_id": request_id,
             "order_id": order_id,
-            "return_reason": return_reason.strip(),
-            "request_status": "Pending"
+            "return_reason": return_reason,
+            "request_status": "Pending",
+            "eligibility": eligibility
         }
 
-    except Exception:
-        connection.rollback()
-        raise
+    except Exception as e:
+
+        if connection:
+            connection.rollback()
+
+        print("Return request error:", e)
+
+        return {
+            "success": False,
+            "message": "Unable to submit return request. Please try again."
+        }
 
     finally:
-        cursor.close()
-        connection.close()
+
+        if cursor:
+            cursor.close()
+
+        if connection:
+            connection.close()

@@ -23,6 +23,16 @@ utterance,intent
 "My order has not arrived on time",Delivery Delay
 "The delivery date has passed",Delivery Delay
 "My shipment is delayed",Delivery Delay
+"My order has not arrived",Delivery Delay
+"My package is still in transit",Delivery Delay
+"Tracking information is not updating",Delivery Delay
+"My tracking status has not changed",Delivery Delay
+"The courier has not delivered my package",Delivery Delay
+"My delivery is taking too long",Delivery Delay
+"Where is my package",Delivery Delay
+"My order is stuck in transit",Delivery Delay
+"The expected delivery date has passed",Delivery Delay
+"I cannot track my shipment",Delivery Delay
 "I have been waiting too long for my order",Delivery Delay
 "My payment failed during checkout",Payment Issue
 "Money was deducted but my order was not placed",Payment Issue

@@ -1,21 +1,15 @@
 SHOW TABLES;
+describe orders;
 SELECT
+    c.cust_id,
+    c.cust_name,
+    c.email,
     o.order_id,
-    o.order_status,
-    o.delivery_date,
-    p.product_name,
-    p.returnable,
-    DATEDIFF(CURDATE(), o.delivery_date) AS days_since_delivery
-FROM orders o
-JOIN products p
-    ON o.product_id = p.product_id
-WHERE o.order_status = 'Delivered'
-  AND p.returnable = 1
-  AND o.delivery_date IS NOT NULL
-  AND DATEDIFF(CURDATE(), o.delivery_date) BETWEEN 0 AND 7;
-  
-  SELECT * FROM products;
-  SELECT * FROM customers;
+    o.product_id,
+    o.order_status
+FROM customers c
+JOIN orders o
+    ON c.cust_id = o.cust_id;
 
 CREATE DATABASE returnwisedb;
 
@@ -160,3 +154,6 @@ SELECT * FROM return_requests;
 
 SELECT * FROM return_requests
 WHERE order_id = 6;
+
+DESCRIBE products;
+DESCRIBE orders;

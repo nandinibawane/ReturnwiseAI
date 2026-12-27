@@ -1,13 +1,5 @@
-import joblib
-from pathlib import Path
-
-# Get the main ReturnwiseAI project folder
-BASE_DIR = Path(__file__).resolve().parents[2]
-
-# Locate the model inside the models folder
-MODEL_PATH = BASE_DIR / "models" / "complaint_classifier.pkl"
-
-model = joblib.load(MODEL_PATH)
+# Uses the same model and text cleaning as the chatbot.
+from chatbotf1.intent_service import classify_complaint
 
 
 def predict_intent(complaint: str):
@@ -31,11 +23,13 @@ def predict_intent(complaint: str):
         "order delayed"
     ]
 
+    # "My refund has not arrived" is not a delivery problem.
+    if any(word in text for word in ["refund", "money", "payment"]):
+        delivery_keywords = []
+
     for keyword in delivery_keywords:
         if keyword in text:
             return "Delivery Issues"
 
     # Use ML model for other complaints
-    prediction = model.predict([complaint])
-
-    return prediction[0]
+    return classify_complaint(complaint)["predicted_intent"]

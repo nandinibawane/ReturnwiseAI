@@ -1,5 +1,5 @@
 
-from backend.database import get_db_connection
+from database import get_db_connection
 
 
 def get_order_details(order_id: int):
@@ -9,18 +9,22 @@ def get_order_details(order_id: int):
     try:
         cursor = connection.cursor(dictionary=True)
 
-        query = """
-            SELECT
-                order_id,
-                cust_id,
-                product_id,
-                quantity,
-                order_date,
-                delivery_date,
-                order_status,
-                payment_status
-            FROM orders
-            WHERE order_id = %s
+        query="""SELECT
+                o.order_id,
+                o.cust_id,
+                o.product_id,
+                p.product_name,
+                p.category,
+                p.price,
+                o.quantity,
+                o.order_date,
+                o.delivery_date,
+                o.order_status,
+                o.payment_status
+            FROM orders o
+            JOIN products p
+                ON o.product_id = p.product_id
+            WHERE o.order_id = %s
         """
 
         cursor.execute(query, (order_id,))

@@ -1,5 +1,5 @@
 
-from backend.database import get_db_connection
+from database import get_db_connection
 
 
 def get_refund_details(order_id: int):
@@ -9,6 +9,7 @@ def get_refund_details(order_id: int):
     try:
         query = """
             SELECT
+            
                 r.refund_id,
                 rr.request_id,
                 rr.order_id,
@@ -19,6 +20,8 @@ def get_refund_details(order_id: int):
             JOIN return_requests rr
                 ON r.request_id = rr.request_id
             WHERE rr.order_id = %s
+            ORDER BY rr.request_id DESC
+            LIMIT 1
         """
 
         cursor.execute(query, (order_id,))

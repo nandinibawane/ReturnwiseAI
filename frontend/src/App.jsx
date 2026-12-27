@@ -41,6 +41,42 @@ function App() {
   const [refundLoading, setRefundLoading] = useState(false);
   const [refundError, setRefundError] = useState("");
 
+  // Common chatbot API function
+  async function sendChatMessage(userMessage) {
+    const response = await fetch("http://127.0.0.1:8000/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        complaint: userMessage,
+        session_id: sessionId
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.detail || "Chat request failed.");
+    }
+
+    return data;
+  }
+
+  // Add bot response, including selectable orders
+  function addBotMessage(data) {
+    setMessages((previous) => [
+      ...previous,
+      {
+        sender: "bot",
+        text: data.response,
+        options: Array.isArray(data.options) ? data.options : [],
+        orders: Array.isArray(data.orders) ? data.orders : [],
+        status: data.status,
+        intent: data.intent,
+        source: data.source
+      }
+    ]);
+  }
+
   // Chatbot
   async function handleSend() {
     if (!complaint.trim() || loading) return;
@@ -56,31 +92,73 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          complaint: currentComplaint,
-          session_id: sessionId
-        })
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.detail || "Chat request failed.");
-      }
-
-      setMessages((previous) => [
-        ...previous,
-        { sender: "bot", text: data.response }
-      ]);
+      const data = await sendChatMessage(currentComplaint);
+      addBotMessage(data);
     } catch (error) {
       setMessages((previous) => [
         ...previous,
         {
           sender: "bot",
-          text: "Unable to connect to the server. Please try again."
+          text: error.message || "Unable to connect to the server."
+        }
+      ]);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  // Send clarification/category option
+  async function handleOptionClick(option) {
+    if (loading) return;
+
+    setMessages((previous) => [
+      ...previous,
+      { sender: "user", text: option }
+    ]);
+
+    setLoading(true);
+
+    try {
+      const data = await sendChatMessage(option);
+      addBotMessage(data);
+    } catch (error) {
+      setMessages((previous) => [
+        ...previous,
+        {
+          sender: "bot",
+          text: error.message || "Unable to connect to the server."
+        }
+      ]);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  // Select an order returned by the backend
+  async function handleOrderSelect(order) {
+    if (loading) return;
+
+    const selectedOrderId = String(order.order_id);
+
+    setMessages((previous) => [
+      ...previous,
+      {
+        sender: "user",
+        text: `I select Order #${selectedOrderId}`
+      }
+    ]);
+
+    setLoading(true);
+
+    try {
+      const data = await sendChatMessage(selectedOrderId);
+      addBotMessage(data);
+    } catch (error) {
+      setMessages((previous) => [
+        ...previous,
+        {
+          sender: "bot",
+          text: error.message || "Unable to select this order."
         }
       ]);
     } finally {
@@ -230,7 +308,7 @@ function App() {
     }
   }
 
-  // Display chatbot messages, including structured refund responses
+  // Display chatbot messages
   function renderMessage(message) {
     if (typeof message.text === "string") {
       return message.text;
@@ -392,6 +470,60 @@ function App() {
                     className={`message ${message.sender}`}
                   >
                     {renderMessage(message)}
+
+                    {/* CLARIFICATION AND CATEGORY OPTIONS */}
+                    {message.sender === "bot" &&
+                      Array.isArray(message.options) &&
+                      message.options.length > 0 && (
+                        <div className="chat-options">
+                          {message.options.map((option) => (
+                            <button
+                              key={option}
+                              type="button"
+                              className="chat-option-button"
+                              onClick={() => handleOptionClick(option)}
+                              disabled={loading}
+                            >
+                              {option}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+
+                    {/* CUSTOMER ORDER SELECTION */}
+                    {message.sender === "bot" &&
+                      Array.isArray(message.orders) &&
+                      message.orders.length > 0 && (
+                        <div className="chat-options order-options">
+                          {message.orders.map((order) => (
+                            <div
+                              key={order.order_id}
+                              className="order-selection-card"
+                            >
+                              <h4>Order #{order.order_id}</h4>
+
+                              <p>
+                                <b>Product ID:</b> {order.product_id}
+                              </p>
+                              <p>
+                                <b>Product Name:</b> {order.product_name}
+                              </p>
+                              <p>
+                                <b>Order Status:</b> {order.order_status}
+                              </p>
+
+                              <button
+                                type="button"
+                                className="chat-option-button"
+                                onClick={() => handleOrderSelect(order)}
+                                disabled={loading}
+                              >
+                                Select Order
+                              </button>
+                            </div>
+                          ))}
+                        </div>
+                      )}
                   </div>
                 ))}
 
