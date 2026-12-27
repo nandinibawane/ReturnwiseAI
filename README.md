@@ -8,9 +8,9 @@ The chatbot uses machine learning-based intent classification and guided follow-
 
 ## Problem Statement
 
--Traditional e-commerce return systems often require customers to navigate predefined categories and options to report an issue. 
--Customers may not always know which category accurately represents their problem.
--This can make complaint registration and return assistance confusing.
+Traditional e-commerce return systems often require customers to navigate predefined categories and options to report an issue. 
+Customers may not always know which category accurately represents their problem.
+This can make complaint registration and return assistance confusing.
 
 ## Proposed Solution
 
@@ -166,8 +166,11 @@ Open the frontend URL displayed in your terminal.
 ## Project Information
 
 **Project:** ReturnWise AI
+
 **Project Type:** Individual Project
+
 **Category:** AI / Machine Learning / Full-Stack Development
+
 **Objective:** To simplify e-commerce complaint handling and return management through dashboard-based functionality and natural language interaction.
 
 ---
