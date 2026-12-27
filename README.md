@@ -2,6 +2,12 @@
 
 A chatbot-based application designed to help customers with e-commerce issues such as delivery delays, product complaints, returns, and refunds.
 
+### Latest Version
+
+The improved chatbot implementation is available in the [`feature/improved-chatbot`](../../tree/feature/improved-chatbot) branch.
+
+This branch includes enhanced intent clarification, context-aware conversations, customer order lookup, and return/refund workflows.
+
 ### Tech Stack
 Python, React, FastAPI, MySQL, Scikit-learn, NLP
 
@@ -12,8 +18,7 @@ Python, React, FastAPI, MySQL, Scikit-learn, NLP
 - Retrieves customer order details from MySQL.
 
 ### Future Scope
-- Confidence-based intent verification.
-- Automated return, refund, and cancellation workflows.
+- Further improvement of intent classification and confidence handling.
+- Enhanced automation of return, refund, and cancellation workflows.
 - Improved customer verification and chatbot responses.
 
-**Status:** Currently under development.
